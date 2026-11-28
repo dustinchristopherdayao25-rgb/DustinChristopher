@@ -1,0 +1,92 @@
+.hobbies {
+  text-align: center;
+  background: #2a2219;
+}
+
+.hobbies h2 {
+  font-family: "Pirata One", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  color: #f2a93b;
+  margin-bottom: 25px;
+}
+
+.hobby-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.hobby {
+  padding: 30px 20px;
+  border: 2px solid #7f9a55;
+  background: #000;
+}
+
+.hobby h3 {
+  font-size: 1.4rem;
+  color: #f2a93b;
+  margin-bottom: 8px;
+}
+
+/* phone */
+@media (max-width: 600px) {
+  .hobby-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* large screens */
+@media (min-width: 1440px) {
+  .hobbies h2 {
+    font-size: 4.5rem;
+  }
+
+  .hobby-list {
+    max-width: 850px;
+    font-size: 1.3rem;
+  }
+
+  .hobby h3 {
+    font-size: 1.8rem;
+  }
+}
+
+/* extra large screens */
+@media (min-width: 2200px) {
+  .hobbies h2 {
+    font-size: 6rem;
+  }
+
+  .hobby-list {
+    max-width: 1200px;
+    font-size: 1.8rem;
+  }
+
+  .hobby h3 {
+    font-size: 2.5rem;
+  }
+}
+
+/* 4K screens */
+@media (min-width: 3200px) {
+  .hobbies h2 {
+    font-size: 8.5rem;
+  }
+
+  .hobby-list {
+    max-width: 1800px;
+    gap: 60px;
+    font-size: 2.6rem;
+  }
+
+  .hobby {
+    padding: 60px 40px;
+  }
+
+  .hobby h3 {
+    font-size: 3.6rem;
+  }
+}

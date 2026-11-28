@@ -1,0 +1,75 @@
+.about {
+  text-align: center;
+  background: #1c1712;
+}
+
+.about h2 {
+  font-family: "Pirata One", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  color: #f2a93b;
+  margin-bottom: 25px;
+}
+
+.about-box {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 30px;
+  border: 2px solid #7f9a55;
+  background: #000;
+}
+
+.about-box ul {
+  list-style: none;
+  margin-top: 20px;
+  overflow-wrap: anywhere;
+}
+
+.about-box li {
+  padding: 8px 0;
+  border-top: 1px solid #3a3226;
+}
+
+/* small phone */
+@media (max-width: 400px) {
+  .about-box {
+    padding: 20px 15px;
+  }
+}
+
+/* large screens */
+@media (min-width: 1440px) {
+  .about h2 {
+    font-size: 4.5rem;
+  }
+
+  .about-box {
+    max-width: 850px;
+    font-size: 1.3rem;
+  }
+}
+
+/* extra large screens */
+@media (min-width: 2200px) {
+  .about h2 {
+    font-size: 6rem;
+  }
+
+  .about-box {
+    max-width: 1200px;
+    font-size: 1.8rem;
+  }
+}
+
+/* 4K screens */
+@media (min-width: 3200px) {
+  .about h2 {
+    font-size: 8.5rem;
+  }
+
+  .about-box {
+    max-width: 1800px;
+    padding: 60px;
+    font-size: 2.6rem;
+  }
+}
