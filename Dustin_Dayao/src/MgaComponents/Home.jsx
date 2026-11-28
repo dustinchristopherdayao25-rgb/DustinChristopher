@@ -2,7 +2,8 @@ import PalmTree from "./Palmtree";
 import "./Home.css";
 
 
-const photo = "";
+
+const photo = "dayao.jpg";
 
 function Home() {
   return (
